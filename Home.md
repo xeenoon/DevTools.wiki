@@ -43,8 +43,6 @@ ran(x,y) will print out a random number between x,y
 
 doum will do double math on an equation:
 
-![image](https://user-images.githubusercontent.com/92002241/169677046-90e5ef81-09d1-4840-b8b1-a287d9dc2400.png)
-
 ![image](https://user-images.githubusercontent.com/92002241/169677074-65e3b892-9dd5-4647-954d-91dd4c347dfb.png)
 
 You can also do boolean conditions. For example,
