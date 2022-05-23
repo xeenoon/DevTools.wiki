@@ -1,0 +1,11 @@
+# Welcome to the DevTools WIKI!
+### Below is a general summary of the purpose of the app, as well as the different tools available within the app. These *types* of tools are split into different subsections of the wiki.
+The DevTools app was designed to be a useful tool for developers who needed to quickly check the binary value of a number, or what different bitwise operations would do to different numbers. The app can also work the other way around, inputting binary values, and getting out a ulong.
+To assist with this, the app also works as a calculator. 
+There are x types of tools:
+* Bitmath
+* Variables
+* Decimal
+* Hexadecimal
+* Networking
+* Fun
