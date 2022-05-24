@@ -3,7 +3,7 @@
 The DevTools app was designed to be a useful tool for developers who needed to quickly check the binary value of a number, or what different bitwise operations would do to different numbers. The app can also work the other way around, inputting binary values, and getting out a ulong.
 To assist with this, the app also works as a calculator. 
 There are x types of tools:
-* Bitmath
+* [Bitmath](https://github.com/xeenoon/DevTools/wiki/Bitmath)
 * Variables
 * Decimal
 * Hexadecimal
