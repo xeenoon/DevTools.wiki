@@ -14,7 +14,7 @@ As well as general math functions (*,/,+,-) the app also automatically calculate
 ## Bitmath tools available with the DevTools app include:
 **V**: A temporary variable that has a value of whatever the previous answer was.
 
-![image](https://user-images.githubusercontent.com/92002241/169969775-49dd6b77-5d1b-41d5-b4e5-d48060608485.png)
+![image](https://user-images.githubusercontent.com/92002241/169971954-86a1c9c7-ff77-4899-97ba-1f9645e82128.png)
 
 **Np**
 Doesn’t print the result as binary
