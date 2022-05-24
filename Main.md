@@ -7,5 +7,5 @@ There are x types of tools:
 * [Variables](https://github.com/xeenoon/DevTools/wiki/Variables)
 * [Decimal](https://github.com/xeenoon/DevTools/wiki/Decimals)
 * [Hexadecimal](https://github.com/xeenoon/DevTools/wiki/Hexadecimal)
-* Networking
+* [Networking](https://github.com/xeenoon/DevTools/wiki/Networking)
 * Fun
