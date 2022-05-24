@@ -4,7 +4,7 @@ The DevTools app was designed to be a useful tool for developers who needed to q
 To assist with this, the app also works as a calculator. 
 There are x types of tools:
 * [Bitmath](https://github.com/xeenoon/DevTools/wiki/Bitmath)
-* Variables
+* [Variables](https://github.com/xeenoon/DevTools/wiki/Variables)
 * Decimal
 * Hexadecimal
 * Networking
