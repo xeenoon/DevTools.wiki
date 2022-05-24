@@ -11,11 +11,9 @@ As well as general math functions (*,/,+,-) the app also automatically calculate
 
 
 Bitmath tools available with the DevTools app include:
-V:
-A temporary variable that has a value of whatever the previous answer was.
+V: A temporary variable that has a value of whatever the previous answer was.
 
-![image](https://user-images.githubusercontent.com/92002241/169926177-3e2d66ee-241f-4789-a066-b80082f66d9b.png)
-
+![image](https://user-images.githubusercontent.com/92002241/169926700-289c3320-5faa-4ae9-8eeb-c0a137646241.png)
 
 **Np**
 Doesn’t print the result as binary
