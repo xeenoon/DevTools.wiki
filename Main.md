@@ -8,4 +8,4 @@ There are 6 types of tools:
 * [Decimal](https://github.com/xeenoon/DevTools/wiki/Decimals)
 * [Hexadecimal](https://github.com/xeenoon/DevTools/wiki/Hexadecimal)
 * [Networking](https://github.com/xeenoon/DevTools/wiki/Networking)
-* Fun
+* [General](https://github.com/xeenoon/DevTools/wiki/General)
