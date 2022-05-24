@@ -6,6 +6,6 @@ There are x types of tools:
 * [Bitmath](https://github.com/xeenoon/DevTools/wiki/Bitmath)
 * [Variables](https://github.com/xeenoon/DevTools/wiki/Variables)
 * [Decimal](https://github.com/xeenoon/DevTools/wiki/Decimals)
-* Hexadecimal
+* [Hexadecimal](https://github.com/xeenoon/DevTools/wiki/Hexadecimal)
 * Networking
 * Fun
