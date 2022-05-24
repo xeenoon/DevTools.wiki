@@ -5,7 +5,7 @@ To assist with this, the app also works as a calculator.
 There are x types of tools:
 * [Bitmath](https://github.com/xeenoon/DevTools/wiki/Bitmath)
 * [Variables](https://github.com/xeenoon/DevTools/wiki/Variables)
-* Decimal
+* [Decimal](https://github.com/xeenoon/DevTools/wiki/Decimals)
 * Hexadecimal
 * Networking
 * Fun
