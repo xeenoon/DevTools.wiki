@@ -1,4 +1,4 @@
-# As well as offering binary math operations on integers, DevTools also allows you to see the binary value of doubles and floats.
+## As well as offering binary math operations on integers, DevTools also allows you to see the binary value of doubles and floats.
 
 ### doub
 
