@@ -6,7 +6,7 @@ The asci(value) command can be used to print out a string in a large font. For e
 
 ![image](https://user-images.githubusercontent.com/92002241/169989815-a1abc2b5-9904-41bf-b1c1-77285a183b11.png)
 ![image](https://user-images.githubusercontent.com/92002241/169989851-2ce15a7b-bf4f-443a-9d14-7c489e55d4b6.png)
-![image](https://user-images.githubusercontent.com/92002241/169989942-41b7baf4-59b8-4e56-ba65-0c1701af37fc.png)
+![image](https://user-images.githubusercontent.com/92002241/169992920-95413584-a01c-47a9-bac6-70a45da614c3.png)
 
 As seen in example 3, if the outputted asci value is too long, it will wrap over on the side of the screen and become unreadable.
 
