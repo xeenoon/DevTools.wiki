@@ -4,7 +4,9 @@ The general app works as a bitcalculator. Any number you type into the app, will
 ![image](https://user-images.githubusercontent.com/92002241/169968684-a2f7d13e-88d3-441f-93a0-5cc14258013a.png)
 
 
-As well as general math functions (*,/,+,-) the app also automatically calculates bitwise operations (|,&,^,<<.>>). If no value on the left is specified, the operation is automatically done on the previously inputted value. Except for *bitshift* operations, which if no number is specified, the default number inputted is **1** for <<, and **IS NOT SUPPORTED FOR** >>
+As well as general math functions (*,/,+,-) the app also automatically calculates bitwise operations (|,&,^,<<.>>). If no value on the left is specified, the operation is automatically done on the previously inputted value. Except for *left shift* operations, which if no number is specified, the default number inputted is **1** (<<).
+
+**IS NOT SUPPORTED FOR** >>
        
 ![image](https://user-images.githubusercontent.com/92002241/169969044-1a3187ad-0c63-4390-9cd6-3f93c8ef1fbb.png)
 ![image](https://user-images.githubusercontent.com/92002241/169969127-546ac34b-b31f-4197-9401-b2dfe2e38f80.png)
